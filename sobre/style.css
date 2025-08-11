@@ -1,0 +1,229 @@
+
+section{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    p,h3{
+        background-color: transparent;
+    }
+}
+.sobre{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 70px;
+    background-color: rgba(111, 95, 121, 0.377);  
+    max-width: 900px;
+    max-height: 400px;
+    border-radius: 50px;
+    padding: 60px;
+    gap: 10px;
+    font-size: 25px;
+  
+}
+
+footer{
+    background-color: rgba(98, 89, 107, 0.93);
+    
+    img{
+        width: 50px;
+    }
+    div{
+        background-color: transparent;
+    }
+
+}
+img,p,h2,h3{ 
+    background-color: transparent;
+}
+.rodape{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px;
+    
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+
+    img{
+       width: 100px;
+    }
+    
+}
+
+.redes-sociais{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.redes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: rgba(224, 220, 227, 0.664);
+    border-radius: 50%;
+    
+    img{
+        width: 30px;
+    }
+}
+.card:hover{
+    box-shadow: 10px 10px 40px rgba(162, 128, 185, 0.996);
+    background-color: rgba(91, 72, 104, 0.823);
+}
+footer{
+    width: 100%;
+}
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    gap: 15px;
+    
+    img{
+        width: 20px;
+    }
+    a{
+        background-color: transparent;
+        margin: 2px;
+        font-size: 20px;
+
+    }
+    div:hover{
+    border-radius: 30px;
+    padding: 2px;
+    box-shadow: 10px 5px 30px rgba(162, 128, 185, 0.823);
+    }
+}
+
+
+@media screen and (min-width: 300px) and (max-width: 600px) {
+    header{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        
+        nav{
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+        }
+        a{
+            font-size: 20px;
+        }
+        img{
+            width: 9%;
+            height: 9%;
+        }
+    }
+
+    section{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+        h3{
+            font-size: 18px;
+        }
+        p{
+            width: 300px;
+            font-size: 17px;
+
+        }
+    }
+    .sobre{
+        margin: 25px;
+        padding: 20px;
+        text-align: center;
+    }
+    .rodape{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+
+    }
+    .logo{
+        font-size: 16px;
+        img{
+            width: 70px;
+        }
+    }
+    .redes-sociais{
+        font-size: 14px;
+    }
+    .contato{
+        font-size: 15px;
+    }
+}
+
+
+@media screen and (min-width:610px) and (max-width: 900px) {
+    header{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+
+        nav{
+            gap: 35px;
+            
+        }
+        h3{
+            font-size: 38px;
+            width: 50px;
+        }
+        a{
+            font-size: 25px;
+            gap: 30px;
+        }
+    }
+    section{
+        margin: 60px;
+    }
+    .sobre{
+        margin: 25px;
+        padding: 30px;
+        text-align: center;
+        max-height: 90%;
+    }
+
+    .rodape{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 40px;
+        gap: 25px;
+    }
+    .logo{
+
+        img{
+        width: 80px;
+    }
+    }
+    .contato{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+        a{
+            font-size: 13px;
+        }
+    }
+}

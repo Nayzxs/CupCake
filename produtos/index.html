@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link rel="icon" href="/img/cupcake.png">
+    <link rel="stylesheet" href="/stylesGeral.css">
+    <link rel="stylesheet" href="/produtos/style.css">
+
+    <!-- Fontes-->
+    <!-- jost-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- mooli-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Mooli&display=swap"
+        rel="stylesheet">
+</head>
+
+    <body>
+        <header>
+            <h3>Doce Encanto</h3>
+            <nav>
+                <a href="/index.html">Home</a>
+                <a href="/produtos/index.html">Produtos</a>
+                <a href="/sobre/index.html">Sobre</a>
+            </nav>
+
+            <img src="/img/cupcake.png" alt="icone do cupcake" width="40px" height="auto">
+        </header>
+
+
+        <main>
+
+            <section>
+                <div class="container-produtos">
+                    <div class="botoes">
+                        <button style="border: none;" onclick="voltar()">
+                            <img src="/img/left-arrow.png" alt="">
+                        </button>
+                    </div>
+
+                    <div class="conteudo-cakes">
+                        <img id="imagem" src="/img/cupRoxo.jpg" alt="">
+                    </div>
+
+                    <div class="botoes">
+                        <button style="border: none;" onclick="proxima()">
+                            <img src="/img/right-arrow.png" alt="">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="conteudo-text">
+                    <h3 id="sabor">Mirtilo</h3>
+                    <p id="texto">
+                        Um cupcake leve e elegante, feito com massa amanteigada e recheado com geleia artesanal de
+                        mirtilo. A cobertura é de cream cheese suave e aerado, com mirtilos frescos decorando o topo.
+                        Uma explosão sutil de doçura e acidez que encanta o paladar. Ideal para quem gosta de sabores
+                        mais sofisticados e frutados.
+                    </p>
+
+                    <h3>Ingredientes</h3>
+                    <p id="descricaoIngredientes">
+                        Farinha de trigo, açúcar, ovos, manteiga, leite, mirtilos frescos, geleia de mirtilo, cream
+                        cheese e fermento químico.
+                    </p>
+                </div>
+
+            </section>
+        </main>
+
+
+        <script src="/produtos/spript.js"></script>
+        
+    </body>
+</html>
